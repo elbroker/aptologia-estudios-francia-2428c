@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (1827 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (1828 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-2428c/
 
@@ -987,6 +987,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Biarritz (Francia) vs Saint-Nazaire (Francia): Biarritz (Francia) es 3,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-biarritz-vs-saint-nazaire.html) | <https://www.aptologia.com/estudios/comparar-venta-biarritz-vs-saint-nazaire> |
 | [Venta en Biarritz (Francia) vs Santa Rosa (Brasil): Biarritz (Francia) es 12,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-biarritz-fr-vs-santa-rosa-br.html) | <https://www.aptologia.com/estudios/comparar-venta-biarritz-fr-vs-santa-rosa-br> |
 | [Venta en Biarritz (Francia) vs Tavira (Portugal): Biarritz (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-biarritz-fr-vs-tavira-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-biarritz-fr-vs-tavira-pt> |
+| [Venta en Biarritz (Francia) vs Tlajomulco de Zúñiga (México): Biarritz (Francia) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-biarritz-fr-vs-tlajomulco-de-zuniga-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-biarritz-fr-vs-tlajomulco-de-zuniga-mx> |
 | [Venta en Biarritz (Francia) vs Valongo (Portugal): Biarritz (Francia) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-biarritz-fr-vs-valongo-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-biarritz-fr-vs-valongo-pt> |
 | [Venta en Biarritz (Francia) vs Villa Alemana (Chile): Biarritz (Francia) es 6,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-biarritz-fr-vs-villa-alemana-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-biarritz-fr-vs-villa-alemana-cl> |
 | [Venta en Biarritz (Francia) vs Villa la Angostura (Argentina): Biarritz (Francia) es 3,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-biarritz-fr-vs-villa-la-angostura-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-biarritz-fr-vs-villa-la-angostura-ar> |
