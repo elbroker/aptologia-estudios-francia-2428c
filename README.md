@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (1829 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (1830 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-2428c/
 
@@ -1111,6 +1111,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Carcassonne (Francia) vs Porto (Portugal): Porto (Portugal) es 2,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-carcassonne-fr-vs-porto-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-carcassonne-fr-vs-porto-pt> |
 | [Venta en Carcassonne (Francia) vs Puerto Varas (Chile): Puerto Varas (Chile) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-carcassonne-fr-vs-puerto-varas-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-carcassonne-fr-vs-puerto-varas-cl> |
 | [Venta en Carcassonne (Francia) vs Punilla (Argentina): Carcassonne (Francia) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-carcassonne-fr-vs-punilla-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-carcassonne-fr-vs-punilla-ar> |
+| [Venta en Carcassonne (Francia) vs Rio Grande (Brasil): Carcassonne (Francia) es 3,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-carcassonne-fr-vs-rio-grande-br.html) | <https://www.aptologia.com/estudios/comparar-venta-carcassonne-fr-vs-rio-grande-br> |
 | [Venta en Carcassonne (Francia) vs Roquetas de Mar (España): Carcassonne (Francia) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-carcassonne-fr-vs-roquetas-de-mar-es.html) | <https://www.aptologia.com/estudios/comparar-venta-carcassonne-fr-vs-roquetas-de-mar-es> |
 | [Venta en Carcassonne (Francia) vs Salta (Argentina): Carcassonne (Francia) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-carcassonne-fr-vs-salta-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-carcassonne-fr-vs-salta-ar> |
 | [Venta en Carcassonne (Francia) vs San Luis (Argentina): Carcassonne (Francia) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-carcassonne-fr-vs-san-luis-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-carcassonne-fr-vs-san-luis-ar> |
