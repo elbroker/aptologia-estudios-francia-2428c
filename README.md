@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (1828 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (1829 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-2428c/
 
@@ -1228,6 +1228,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Grenoble (Francia) vs Pelotas (Brasil): Grenoble (Francia) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-grenoble-fr-vs-pelotas-br.html) | <https://www.aptologia.com/estudios/comparar-venta-grenoble-fr-vs-pelotas-br> |
 | [Venta en Grenoble (Francia) vs Punta Cana (República Dominicana): Punta Cana (República Dominicana) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-grenoble-fr-vs-punta-cana-do.html) | <https://www.aptologia.com/estudios/comparar-venta-grenoble-fr-vs-punta-cana-do> |
 | [Venta en Grenoble (Francia) vs Reims (Francia): Reims (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-grenoble-vs-reims.html) | <https://www.aptologia.com/estudios/comparar-venta-grenoble-vs-reims> |
+| [Venta en Grenoble (Francia) vs Rennes (Francia): Rennes (Francia) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-grenoble-vs-rennes.html) | <https://www.aptologia.com/estudios/comparar-venta-grenoble-vs-rennes> |
 | [Venta en Grenoble (Francia) vs Rio de Janeiro (Brasil): Rio de Janeiro (Brasil) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-grenoble-fr-vs-rio-de-janeiro-br.html) | <https://www.aptologia.com/estudios/comparar-venta-grenoble-fr-vs-rio-de-janeiro-br> |
 | [Venta en Grenoble (Francia) vs San Miguel de Tucumán (Argentina): Grenoble (Francia) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-grenoble-fr-vs-san-miguel-de-tucuman-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-grenoble-fr-vs-san-miguel-de-tucuman-ar> |
 | [Venta en Grenoble (Francia) vs São João Del Rei (Brasil): Grenoble (Francia) es 2,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-2428c/comparar-venta-grenoble-fr-vs-sao-joao-del-rei-br.html) | <https://www.aptologia.com/estudios/comparar-venta-grenoble-fr-vs-sao-joao-del-rei-br> |
